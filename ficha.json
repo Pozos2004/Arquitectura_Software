@@ -1,0 +1,6 @@
+{
+  "alias": "José Eduardo Pozos Zecua y Raquel Garzón Soto",
+  "proyecto": "Sistema de Inventario Web",
+  "descripcion": "Aplicación web desarrollada bajo arquitectura MVC para la gestión de una tienda. Permite el control de productos (SKU, precios, stock), categorías y proveedores. Incluye un dashboard con alertas automáticas de reabastecimiento y un diseño responsivo con modo oscuro.",
+  "tecnologias": ["PHP", "MySQL", "PDO", "Bootstrap 5", "HTML5", "CSS3", "JavaScript"]
+}
